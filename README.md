@@ -16,11 +16,11 @@ Projeto de aquecimento para praticar lógica, manipulação de arquivos (`pathli
         "Compactados": [".zip", ".rar"]
     }
 
-1. Execute o script:
+2. Execute o script:
 
 Bash:
 python main.py
 
-2. Informe o nome da pasta que deseja organizar.
+3. Informe o nome da pasta que deseja organizar.
 
-3. Confira o relatório exibido no terminal e confirme se deseja mover (e, se houver duplicados, renomear) os arquivos.
+4. Confira o relatório exibido no terminal e confirme se deseja mover (e, se houver duplicados, renomear) os arquivos.
